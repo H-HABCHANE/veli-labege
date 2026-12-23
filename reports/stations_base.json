@@ -1,0 +1,182 @@
+{
+ "scenario": "base",
+ "flotte": 60,
+ "stations": 8,
+ "jours_de_test": 60,
+ "departs": {
+  "glouton": 553.0,
+  "arrets_les_plus_desservis": 553.0,
+  "lieux_les_plus_actifs": 504.5,
+  "couverture_sans_simulation": 553.0
+ },
+ "resultats": {
+  "arrets_les_plus_desservis": {
+   "demandes": 76.533,
+   "servis": 49.167,
+   "refus": 27.367,
+   "part_servie": 0.645,
+   "km_voiture_evites": 121.166,
+   "detours": 21.483,
+   "trajets_par_vehicule": 0.819,
+   "gain_sur_couverture": -308.6,
+   "gain_ic95": 5.1,
+   "stations": [
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    109,
+    111
+   ],
+   "noms": [
+    "Université Paul Sabatier",
+    "Ramonville",
+    "Faculté de Pharmacie",
+    "Malepère",
+    "Fonsegrives Entiore",
+    "ENAC",
+    "Champs Pinsons",
+    "Clément Ader"
+   ],
+   "stock": [
+    16,
+    0,
+    5,
+    1,
+    12,
+    1,
+    14,
+    11
+   ]
+  },
+  "lieux_les_plus_actifs": {
+   "demandes": 397.0,
+   "servis": 247.883,
+   "refus": 149.117,
+   "part_servie": 0.625,
+   "km_voiture_evites": 420.805,
+   "detours": 62.633,
+   "trajets_par_vehicule": 4.131,
+   "gain_sur_couverture": -109.8,
+   "gain_ic95": 5.9,
+   "stations": [
+    57,
+    56,
+    58,
+    65,
+    34,
+    66,
+    64,
+    52
+   ],
+   "noms": [
+    "grille 135",
+    "grille 134",
+    "grille 136",
+    "grille 152",
+    "grille 82",
+    "grille 153",
+    "grille 151",
+    "grille 118"
+   ],
+   "stock": [
+    0,
+    0,
+    5,
+    16,
+    6,
+    16,
+    1,
+    16
+   ]
+  },
+  "couverture_sans_simulation": {
+   "demandes": 700.183,
+   "servis": 357.717,
+   "refus": 342.467,
+   "part_servie": 0.511,
+   "km_voiture_evites": 582.158,
+   "detours": 105.45,
+   "trajets_par_vehicule": 5.962,
+   "gain_sur_couverture": 0.0,
+   "gain_ic95": 0.0,
+   "stations": [
+    24,
+    26,
+    57,
+    71,
+    18,
+    54,
+    66,
+    16
+   ],
+   "noms": [
+    "grille 62",
+    "grille 64",
+    "grille 135",
+    "grille 169",
+    "grille 47",
+    "grille 129",
+    "grille 153",
+    "grille 45"
+   ],
+   "stock": [
+    7,
+    2,
+    0,
+    3,
+    16,
+    14,
+    13,
+    5
+   ]
+  },
+  "optimise": {
+   "demandes": 642.233,
+   "servis": 542.933,
+   "refus": 99.3,
+   "part_servie": 0.846,
+   "km_voiture_evites": 1056.389,
+   "detours": 48.15,
+   "trajets_par_vehicule": 9.049,
+   "gain_sur_couverture": 185.2,
+   "gain_ic95": 7.1,
+   "stations": [
+    25,
+    23,
+    26,
+    58,
+    10,
+    71,
+    66,
+    0
+   ],
+   "noms": [
+    "grille 63",
+    "grille 61",
+    "grille 64",
+    "grille 136",
+    "grille 28",
+    "grille 169",
+    "grille 153",
+    "grille 8"
+   ],
+   "stock": [
+    6,
+    8,
+    9,
+    7,
+    5,
+    8,
+    14,
+    3
+   ]
+  }
+ },
+ "hasard_servis": [
+  148.8,
+  212.8
+ ]
+}

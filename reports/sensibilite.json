@@ -1,0 +1,98 @@
+{
+ "base": {
+  "servis": 540.1,
+  "part_servie": 0.842,
+  "par_vehicule": 9.0,
+  "km_voiture_evites": 1056,
+  "avantage_sur_couverture": 183.1,
+  "ic95": 10.5
+ },
+ "flotte 30": {
+  "servis": 404.5,
+  "part_servie": 0.649,
+  "par_vehicule": 13.48,
+  "km_voiture_evites": 810,
+  "avantage_sur_couverture": 208.5,
+  "ic95": 9.4
+ },
+ "flotte 90": {
+  "servis": 606.1,
+  "part_servie": 0.93,
+  "par_vehicule": 6.73,
+  "km_voiture_evites": 1155,
+  "avantage_sur_couverture": 138.3,
+  "ic95": 8.6
+ },
+ "flotte 120": {
+  "servis": 639.6,
+  "part_servie": 0.97,
+  "par_vehicule": 5.33,
+  "km_voiture_evites": 1216,
+  "avantage_sur_couverture": 82.6,
+  "ic95": 9.1
+ },
+ "VELI peu attirant": {
+  "servis": 306.0,
+  "part_servie": 0.919,
+  "par_vehicule": 5.1,
+  "km_voiture_evites": 600,
+  "avantage_sur_couverture": 63.5,
+  "ic95": 6.3
+ },
+ "VELI très attirant": {
+  "servis": 879.6,
+  "part_servie": 0.749,
+  "par_vehicule": 14.66,
+  "km_voiture_evites": 1754,
+  "avantage_sur_couverture": 361.6,
+  "ic95": 14.2
+ },
+ "minute deux fois moins lourde": {
+  "servis": 772.5,
+  "part_servie": 0.817,
+  "par_vehicule": 12.87,
+  "km_voiture_evites": 1635,
+  "avantage_sur_couverture": 348.2,
+  "ic95": 12.0
+ },
+ "minute 1,5 fois plus lourde": {
+  "servis": 377.5,
+  "part_servie": 0.85,
+  "par_vehicule": 6.29,
+  "km_voiture_evites": 675,
+  "avantage_sur_couverture": 84.9,
+  "ic95": 7.6
+ },
+ "trajet à 3 euros": {
+  "servis": 377.7,
+  "part_servie": 0.893,
+  "par_vehicule": 6.29,
+  "km_voiture_evites": 734,
+  "avantage_sur_couverture": 103.3,
+  "ic95": 5.8
+ },
+ "bouchons plus forts": {
+  "servis": 542.7,
+  "part_servie": 0.848,
+  "par_vehicule": 9.04,
+  "km_voiture_evites": 1087,
+  "avantage_sur_couverture": 190.0,
+  "ic95": 10.0
+ },
+ "marche limitée à 8 minutes": {
+  "servis": 419.8,
+  "part_servie": 0.879,
+  "par_vehicule": 7.0,
+  "km_voiture_evites": 811,
+  "avantage_sur_couverture": 108.9,
+  "ic95": 8.2
+ },
+ "M916 ouverte aux VELI": {
+  "servis": 436.8,
+  "part_servie": 0.647,
+  "par_vehicule": 7.28,
+  "km_voiture_evites": 813,
+  "avantage_sur_couverture": 70.5,
+  "ic95": 7.8
+ }
+}
