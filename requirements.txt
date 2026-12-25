@@ -5,3 +5,6 @@ matplotlib
 torch
 pytest
 ruff
+pyspark
+folium
+pyproj

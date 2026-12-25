@@ -1,0 +1,54 @@
+liaison,a,b,vol_oiseau_km,voyages,route_h,train_h,trains_jour,gain_h,avion_mois,vols_jour
+Almería – Valencia,04,46,332.0,48383.5,4.57,,,1.33,14152.0,4.23
+Granada – Valencia,18,46,377.3,37033.3,5.52,,,2.18,13740.0,4.1
+Central de Asturias – Vigo - Pontevedra,33,36,269.1,46232.8,4.43,,,1.33,13523.0,4.04
+Málaga – Murcia,29,30,331.6,43936.7,4.74,,,1.5,13495.0,4.03
+Murcia – Sevilla,30,41,433.0,29476.9,6.08,,,2.62,12286.0,3.67
+Alicante - Elche – Málaga,03,29,390.2,31930.7,5.44,,,2.07,11499.0,3.43
+Alicante - Elche – Zaragoza,03,50,379.1,27394.9,5.58,,,2.24,10330.0,3.09
+Alicante - Elche – Pamplona,03,31,506.9,14993.3,7.28,,,3.65,8039.0,2.4
+Vitoria/Gasteiz – Barcelona,01,08,423.3,19606.8,6.0,4.93,6.0,2.24,7393.0,2.21
+Vigo - Pontevedra – Valencia,36,46,761.9,7511.2,10.56,,,6.37,6689.0,2.0
+Murcia – Zaragoza,30,50,416.9,16123.2,6.01,,,2.58,6651.0,1.99
+Santander - Torrelavega – Zaragoza,39,50,313.8,22318.1,4.55,,,1.35,6566.0,1.96
+A Coruña – Santander - Torrelavega,15,39,358.3,19832.6,4.83,,,1.53,6144.0,1.84
+Alicante - Elche – Vigo - Pontevedra,03,36,814.5,6401.7,11.19,,,6.88,6108.0,1.82
+A Coruña – Murcia,15,30,848.8,6495.1,10.69,,,6.3,5726.0,1.71
+Murcia – Pamplona,30,31,538.8,9597.5,7.72,,,4.02,5590.0,1.67
+Valladolid – Zaragoza,47,50,320.8,17955.3,4.73,5.2,4.0,1.52,5546.0,1.66
+Central de Asturias – Zaragoza,33,50,444.7,12223.2,6.44,,,2.95,5541.0,1.66
+Málaga – Vigo - Pontevedra,29,36,713.7,5124.1,11.29,,,7.2,5085.0,1.52
+Sevilla – Valladolid,41,47,499.7,10318.4,6.58,,,2.97,4701.0,1.4
+Pamplona – Central de Asturias,31,33,343.9,13501.0,4.96,,,1.7,4389.0,1.31
+Vigo - Pontevedra – Bilbao,36,48,482.8,7645.9,7.41,,,3.84,4280.0,1.28
+Alicante - Elche – Santander - Torrelavega,03,39,632.0,10089.0,9.21,5.8,2.0,2.65,4238.0,1.27
+Vitoria/Gasteiz – Valencia,01,46,422.9,8785.3,6.36,,,2.92,3952.0,1.18
+Vigo - Pontevedra – Zaragoza,36,50,649.1,5065.9,9.31,11.25,3.0,5.37,3849.0,1.15
+Murcia – Central de Asturias,30,33,720.7,5084.5,9.44,,,5.34,3843.0,1.15
+Vigo - Pontevedra – Sevilla,36,41,601.6,5125.7,8.99,,,5.15,3744.0,1.12
+Murcia – Bilbao,30,48,608.8,5343.2,8.6,,,4.75,3619.0,1.08
+Vigo - Pontevedra – Santander - Torrelavega,36,39,407.6,8082.9,6.23,,,2.82,3546.0,1.06
+Málaga – Valladolid,29,47,551.7,4698.6,8.41,,,4.68,3139.0,0.94
+Murcia – Vigo - Pontevedra,30,36,799.8,3104.0,10.97,,,6.69,2889.0,0.86
+Murcia – Santander - Torrelavega,30,39,648.6,3952.9,8.99,,,5.05,2835.0,0.85
+A Coruña – Granada,15,18,785.6,2956.9,10.83,,,6.58,2712.0,0.81
+Granada – Zaragoza,18,50,556.1,8253.1,8.04,4.68,2.0,1.69,2675.0,0.8
+A Coruña – Pamplona,15,31,549.8,4512.0,7.47,8.67,3.0,3.75,2475.0,0.74
+Granada – Pamplona,18,31,646.3,3300.1,9.14,,,5.2,2433.0,0.73
+Almería – Zaragoza,04,50,551.8,3409.3,8.06,,,4.33,2122.0,0.63
+Pamplona – Vigo - Pontevedra,31,36,581.3,3180.1,8.33,9.22,3.0,4.54,2066.0,0.62
+Granada – Valladolid,18,47,504.8,4018.2,6.97,,,3.35,2008.0,0.6
+Murcia – Valladolid,30,47,512.6,7342.8,6.83,3.98,3.0,1.09,2003.0,0.6
+Granada – Santander - Torrelavega,18,39,690.3,2484.1,9.39,,,5.36,1884.0,0.56
+Granada – Vigo - Pontevedra,18,36,708.6,1775.3,11.11,,,7.04,1728.0,0.52
+Almería – Pamplona,04,31,660.4,2098.9,9.77,,,5.8,1714.0,0.51
+Almería – Central de Asturias,04,33,781.2,1720.5,11.07,,,6.83,1631.0,0.49
+Almería – A Coruña,04,15,874.8,1439.2,12.31,,,7.87,1536.0,0.46
+Almería – Valladolid,04,47,568.5,2273.6,8.45,,,4.69,1522.0,0.45
+Vitoria/Gasteiz – Murcia,01,30,558.5,2277.6,8.07,,,4.33,1417.0,0.42
+Vitoria/Gasteiz – A Coruña,01,15,463.6,3102.7,6.37,7.75,4.0,2.84,1368.0,0.41
+Vitoria/Gasteiz – Vigo - Pontevedra,01,36,495.7,2438.3,7.23,8.28,4.0,3.63,1301.0,0.39
+Almería – Santander - Torrelavega,04,39,736.6,1068.0,10.87,,,6.73,999.0,0.3
+Almería – Vigo - Pontevedra,04,36,806.3,872.3,12.59,,,8.3,970.0,0.29
+Vitoria/Gasteiz – Granada,01,18,634.0,1334.1,8.5,,,4.59,876.0,0.26
+Vitoria/Gasteiz – Almería,01,04,663.7,775.4,9.98,,,6.01,655.0,0.2

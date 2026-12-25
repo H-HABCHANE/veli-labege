@@ -2,6 +2,9 @@
 
 Les VELI (véhicules intermédiaires légers) se situent entre le vélo et la voiture. Ce projet simule leur partage pour les trajets domicile-travail vers deux pôles d'emploi au sud de Toulouse, Labège et Ramonville, à partir de données ouvertes. Il compare plusieurs façons de choisir 8 stations pour 60 véhicules.
 
+> **Aussi dans ce dépôt : [mobilité entre villes avec PySpark](mobilite/README.md).** Reconnaissance du mode de transport sur
+> 24,9 millions de points GPS, et part de l'avion entre villes espagnoles à partir de 262 millions de lignes de flux.
+
 ![Carte des stations](reports/carte.png)
 
 > **À lire avant les chiffres.** Aucun service réel n'a été observé. L'attrait du VELI, sa vitesse et son prix sont des hypothèses. Les volumes de trajets ne sont donc pas des prévisions : les résultats utiles sont les comparaisons entre stratégies, sous les mêmes hypothèses.

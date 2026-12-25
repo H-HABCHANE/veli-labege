@@ -1,0 +1,60 @@
+territoire,nom,lat,lon,pop,ile
+01,Vitoria/Gasteiz,42.8504,-2.6875,333626.0,False
+02,Albacete,38.954,-1.8902,386464.0,False
+03,Alicante - Elche,38.3093,-0.5957,1881762.0,False
+04,Almería,36.8867,-2.3636,731792.0,False
+05,Ávila,40.6623,-4.6459,158421.0,False
+06,Badajoz,38.8685,-6.8508,669943.0,False
+08,Barcelona,41.5074,2.1203,5714730.0,False
+09,Burgos,42.3514,-3.6821,356055.0,False
+10,Cáceres,39.372,-6.4505,389558.0,False
+11,La Bahía de Cádiz,36.6227,-6.0289,1245960.0,False
+12,Castellón de la Plana,39.9657,-0.061,587064.0,False
+13,Ciudad Real,38.9854,-3.9568,492591.0,False
+14,Córdoba,37.8494,-4.7007,776789.0,False
+15,A Coruña,43.2811,-8.3645,1120134.0,False
+16,Cuenca,40.2076,-1.9934,195516.0,False
+17,Girona,41.9628,2.8133,786596.0,False
+18,Granada,37.197,-3.6528,921338.0,False
+19,Guadalajara,40.6267,-3.1929,265588.0,False
+20,Donostia/San Sebastián,43.2807,-1.9153,726033.0,False
+21,Huelva,37.2874,-6.926,525835.0,False
+22,Huesca,42.1279,-0.4299,224264.0,False
+23,Jaén,37.7851,-3.7616,627190.0,False
+24,León,42.6165,-5.6316,451706.0,False
+25,Lleida,41.6325,0.5506,439727.0,False
+26,Logroño,42.4534,-2.4766,319796.0,False
+27,Lugo,43.0013,-7.5651,326013.0,False
+28,Madrid,40.4326,-3.713,6751251.0,False
+29,Málaga,36.7012,-4.5286,1695651.0,False
+30,Murcia,37.9686,-1.1328,1518486.0,False
+31,Pamplona,42.7994,-1.63,661537.0,False
+32,Ourense,42.3376,-7.8948,305223.0,False
+33,Central de Asturias,43.4099,-5.7835,1011792.0,False
+34,Palencia,41.9698,-4.541,159123.0,False
+36,Vigo - Pontevedra,42.2609,-8.6882,944275.0,False
+37,Salamanca,40.9711,-5.6667,327338.0,False
+39,Santander - Torrelavega,43.4016,-3.9367,584507.0,False
+40,Segovia,40.8834,-4.0915,153663.0,False
+41,Sevilla,37.2697,-5.9697,1947852.0,False
+42,Soria,41.8225,-2.6795,88747.0,False
+43,Tarragona - Reus,41.1465,1.1781,822309.0,False
+44,Teruel,40.3564,-1.1197,134545.0,False
+45,Toledo,39.8765,-4.0108,709403.0,False
+46,Valencia,39.452,-0.4196,2589312.0,False
+47,Valladolid,41.6603,-4.7297,519361.0,False
+48,Bilbao,43.2708,-2.9351,1154334.0,False
+49,Zamora,41.5062,-5.7946,168725.0,False
+50,Zaragoza,41.7123,-0.8664,967452.0,False
+51,Ceuta,35.8935,-5.3429,83517.0,False
+52,Melilla,35.2909,-2.9507,86261.0,False
+GCFV,Puerto del Rosario,28.5106,-13.9508,119662.0,True
+GCGM,San Sebastián de la Gomera agregacion de municipios,28.0839,-17.1906,21734.0,True
+GCHI,Frontera agregacion de municipios,27.7217,-18.0457,11298.0,True
+GCLA,"Llanos de Aridane, Los",28.6167,-17.9021,83380.0,True
+GCLP,Las Palmas de Gran Canaria,28.0471,-15.4575,852688.0,True
+GCRR,Arrecife,28.9786,-13.5625,156189.0,True
+GCXO,Santa Cruz de Tenerife - La Laguna,28.5027,-16.2938,927993.0,True
+LEIB,Eivissa,38.9487,1.4017,164528.0,True
+LEMH,Ciutadella de Menorca,39.9948,3.894,95936.0,True
+LEPA,Palma de Mallorca,39.5444,2.7291,912544.0,True

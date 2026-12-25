@@ -1,0 +1,16 @@
+{
+ "points_bruts": 24876978,
+ "points_gardes": 24125201,
+ "personnes": 182,
+ "trajets": 32703,
+ "fenetres": 262425,
+ "etiquetees": {
+  "autre": 103,
+  "bus": 10154,
+  "vélo": 6202,
+  "marche": 12538,
+  "rail": 5396,
+  "voiture": 8279
+ },
+ "personnes_etiquetees": 57
+}

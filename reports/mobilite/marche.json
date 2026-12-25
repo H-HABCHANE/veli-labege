@@ -1,0 +1,32 @@
+{
+ "voyages_plus_de_200_km": 19900038.9,
+ "controle_canaries": {
+  "liaisons": 44,
+  "vus": 0.6772375504000337,
+  "quartiles_grandes_liaisons": [
+   0.58,
+   0.62,
+   0.66
+  ],
+  "grandes_liaisons": 23,
+  "correlation_log": 0.9187337010384015
+ },
+ "part_avion": {
+  "liaisons": 57,
+  "plus_de_passagers_que_de_voyages_vus": 14,
+  "sans_voyage_au_sol_apres_correction": 8,
+  "coefficients": [
+   -1.4879262596989637,
+   0.36046809226622667
+  ],
+  "facteur_erreur": 1.5976559812151747,
+  "facteur_erreur_part_constante": 1.9755307656432912,
+  "a_moins_d_un_facteur_2": 0.6491228070175439,
+  "a_moins_d_un_facteur_2_part_constante": 0.5087719298245614,
+  "part_totale": 0.2779062009344362
+ },
+ "candidates": {
+  "liaisons": 53,
+  "un_aller_retour_par_jour": 29
+ }
+}
